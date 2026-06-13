@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Maria Cecília Leonel!
 
-<!--
-**mcal18/mcal18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an ambitious Class of 2027 student-athlete based in Fort Collins, Colorado, with an international background originating from Brazil. My academic and career goals are focused on **Computer Science** with a heavy specialization in **Cybersecurity, Network Architecture, and Defensive Threat Mitigation**. 
 
-Here are some ideas to get you started:
+### 🛡️ Technical Milestones
+- 📜 **Certification:** CompTIA Cybersecurity Certified
+- 🏆 **Honors:** NCWIT Rising Star Award Recipient
+- 💻 **Competitions:** FBLA State Leadership Conference Qualifier (Website Design & Cybersecurity)
+- 🏫 **Organizations:** Member of the National Technical Honor Society (NTHS) & NHS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏊 Student-Athlete Discipline
+Outside of coding, I train 12+ hours a week as a competitive swimmer for the **Fort Collins Area Swim Team (FAST)** and **Poudre High School Varsity Swimming** (State Meet Alternate). The rigorous demands of elite athletics have instilled in me deep time management skills, intense work ethic, and resilience—values I bring directly to my software engineering projects.
+
+---
+
+### 🧰 Tech Stack & Tools
+- **Security Protocols:** Threat Analysis, Vulnerability Assessment, Network Defenses
+- **Web Development:** Secure Frontend UI Mockups, Responsive Layouts
+- **Languages:** English (Fluent), Portuguese (Native)
+
+---
+
+### 🌐 Let's Connect!
+- 👔 [My LinkedIn Profile](www.linkedin.com/in/maria-cecilia-leonel-tech)
+- 📊 Currently mapping out my college applications targeting top-tier collegiate tech ecosystems and competitive swim programs!
